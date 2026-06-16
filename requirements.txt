@@ -1,0 +1,6 @@
+fastapi
+uvicorn
+requests
+cryptography
+#python -m simulator.iot_simulator
+# uvicorn app.main:app --reload
